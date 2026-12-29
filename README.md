@@ -209,7 +209,7 @@ Credit-Card-Fraud-Detection-Risk-Analytics/
 
 **Power BI Dashboard (.pbix):**
 
-[Open Power BI Dashboard](https://drive.google.com/file/d/1TDKiP77tXc_URJVFopS28CtiNwL-LVyU/view?usp=drive_link)
+[Download Power BI Dashboard (ZIP)](https://drive.google.com/drive/folders/1D8h8Y7TRDKBQ8l-kJIjkSQ-xJaGYkr-G)
 
 **Project Dataset:**
 
